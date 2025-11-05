@@ -12,6 +12,18 @@ A real-time voice-enabled AI assistant with speech-to-text and text-to-speech ca
 - **Multiple Voice Options**: Choose from different voice profiles (US/UK accents, male/female)
 - **Modern UI**: Built with Next.js, React, and Tailwind CSS
 
+## User Interface
+
+![UI Mockup](frontend_mockup.svg)
+
+The interface features a clean, modern chat design with:
+- Message bubbles for user (blue) and bot (gray) responses
+- Control panel with audio toggle, model selector, voice selector, and microphone device selector
+- Input area with microphone button, text field, and send button
+- Real-time loading animations
+
+For detailed UI specifications, see [UI_SCREENSHOT.md](UI_SCREENSHOT.md).
+
 ## Architecture
 
 The project consists of two main components:

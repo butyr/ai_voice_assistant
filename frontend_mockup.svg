@@ -1,0 +1,88 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f5f5f5"/>
+
+  <!-- Main Container -->
+  <rect x="100" y="50" width="600" height="500" fill="white" rx="12" ry="12" stroke="#e0e0e0" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="400" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333">
+    AI Voice Assistant
+  </text>
+
+  <!-- Messages Area Background -->
+  <rect x="120" y="110" width="560" height="290" fill="#fafafa" rx="8" ry="8"/>
+
+  <!-- Bot Message 1 -->
+  <rect x="140" y="130" width="300" height="50" fill="#f0f0f0" rx="12" ry="12"/>
+  <text x="150" y="155" font-family="Arial, sans-serif" font-size="14" fill="#333">
+    Hello! How can I help you today?
+  </text>
+
+  <!-- User Message -->
+  <rect x="360" y="200" width="300" height="50" fill="#3b82f6" rx="12" ry="12"/>
+  <text x="370" y="225" font-family="Arial, sans-serif" font-size="14" fill="white">
+    Tell me about the weather
+  </text>
+
+  <!-- Bot Message 2 -->
+  <rect x="140" y="270" width="280" height="70" fill="#f0f0f0" rx="12" ry="12"/>
+  <text x="150" y="295" font-family="Arial, sans-serif" font-size="14" fill="#333">
+    I'd be happy to help with weather
+  </text>
+  <text x="150" y="315" font-family="Arial, sans-serif" font-size="14" fill="#333">
+    information! What location are you
+  </text>
+  <text x="150" y="335" font-family="Arial, sans-serif" font-size="14" fill="#333">
+    interested in?
+  </text>
+
+  <!-- Control Panel Background -->
+  <rect x="120" y="420" width="560" height="110" fill="white" stroke="#e0e0e0" stroke-width="1" rx="8" ry="8"/>
+
+  <!-- Audio Toggle Button -->
+  <circle cx="145" cy="445" r="18" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="145" y="452" text-anchor="middle" font-size="20" fill="#666">🔊</text>
+
+  <!-- Model Selector -->
+  <rect x="175" y="430" width="150" height="30" fill="white" stroke="#d1d5db" stroke-width="1" rx="4" ry="4"/>
+  <text x="185" y="450" font-family="Arial, sans-serif" font-size="13" fill="#333">Phi-4</text>
+  <polygon points="315,443 320,448 315,453" fill="#666"/>
+
+  <!-- Voice Selector -->
+  <rect x="335" y="430" width="180" height="30" fill="white" stroke="#d1d5db" stroke-width="1" rx="4" ry="4"/>
+  <text x="345" y="450" font-family="Arial, sans-serif" font-size="13" fill="#333">US English (Female)</text>
+  <polygon points="505,443 510,448 505,453" fill="#666"/>
+
+  <!-- Microphone Device Selector -->
+  <rect x="525" y="430" width="140" height="30" fill="white" stroke="#d1d5db" stroke-width="1" rx="4" ry="4"/>
+  <text x="535" y="450" font-family="Arial, sans-serif" font-size="13" fill="#333">Microphone</text>
+  <polygon points="655,443 660,448 655,453" fill="#666"/>
+
+  <!-- Microphone Button -->
+  <circle cx="145" cy="490" r="20" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="145" y="497" text-anchor="middle" font-size="20" fill="#666">🎤</text>
+
+  <!-- Text Input -->
+  <rect x="180" y="472" width="420" height="36" fill="white" stroke="#d1d5db" stroke-width="1" rx="8" ry="8"/>
+  <text x="190" y="494" font-family="Arial, sans-serif" font-size="14" fill="#9ca3af">Type your message...</text>
+
+  <!-- Send Button -->
+  <circle cx="642" cy="490" r="20" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1"/>
+  <polygon points="635,490 649,490 642,483" fill="#666" transform="rotate(45 642 490)"/>
+
+  <!-- Instructions -->
+  <text x="400" y="570" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#666">
+    Click the microphone to speak, or type your message and press Enter
+  </text>
+
+  <!-- Legend -->
+  <text x="50" y="180" font-family="Arial, sans-serif" font-size="11" fill="#888">Bot Messages</text>
+  <rect x="25" y="185" width="15" height="15" fill="#f0f0f0" rx="3" ry="3"/>
+
+  <text x="50" y="220" font-family="Arial, sans-serif" font-size="11" fill="#888">User Messages</text>
+  <rect x="25" y="225" width="15" height="15" fill="#3b82f6" rx="3" ry="3"/>
+
+  <text x="50" y="260" font-family="Arial, sans-serif" font-size="11" fill="#888">Recording</text>
+  <circle cx="33" cy="267" r="7.5" fill="#fee2e2" stroke="#ef4444" stroke-width="1"/>
+</svg>
